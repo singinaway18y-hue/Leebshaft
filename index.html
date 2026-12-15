@@ -1,0 +1,542 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leebshaft | Love has no distance</title>
+<style>
+:root {
+  --wine: #651426;
+  --gold: #b58a48;
+  --cream: #faf3e8;
+  --dark: #382020;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--dark);
+  font-family: Georgia, serif;
+}
+header {
+  text-align: center;
+  padding: 25px 15px;
+  background: #fffaf2;
+}
+.logo {
+  font-size: 45px;
+  color: var(--wine);
+  font-weight: bold;
+}
+.yiddish {
+  color: var(--gold);
+  font-size: 22px;
+  margin: 5px;
+}
+.slogan {
+  font-style: italic;
+  color: var(--wine);
+}
+nav {
+  background: var(--wine);
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+.hero {
+  padding: 65px 22px;
+  text-align: center;
+  background: linear-gradient(135deg,#f9ecda,#e5c9a4);
+}
+.hero h1 {
+  font-size: clamp(38px,7vw,65px);
+  color: var(--wine);
+  margin: 15px 0;
+}
+.hero p {
+  max-width: 550px;
+  margin: 20px auto;
+  line-height: 1.7;
+  font-size: 18px;
+}
+.heart {
+  color: var(--gold);
+  font-size: 65px;
+}
+.btn, button {
+  display: inline-block;
+  background: var(--wine);
+  color: white;
+  padding: 15px 26px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+h2 {
+  color: var(--wine);
+  text-align: center;
+  font-size: 30px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+  gap: 14px;
+}
+.tile {
+  background: #fffaf4;
+  border: 1px solid #dcc6a5;
+  border-radius: 15px;
+  padding: 25px 12px;
+  text-align: center;
+  cursor: pointer;
+}
+.tile:hover {
+  border-color: var(--wine);
+}
+.tile span {
+  display: block;
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+.tile h3 {
+  color: var(--wine);
+  margin: 8px 0;
+}
+.tile p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+form {
+  max-width: 700px;
+  margin: auto;
+  background: #fffaf4;
+  padding: 24px;
+  border: 1px solid #dcc6a5;
+  border-radius: 18px;
+}
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: var(--wine);
+  font-weight: bold;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9c8b5;
+  border-radius: 8px;
+  background: white;
+  font-size: 16px;
+  color: var(--dark);
+}
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.check input { width: auto; }
+form button {
+  width: 100%;
+  margin-top: 25px;
+}
+#summary {
+  white-space: pre-wrap;
+  background: #f3e6d3;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+#photoPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+#photoPreview img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+footer {
+  background: var(--wine);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+footer p { line-height: 1.6; }
+.notice {
+  font-size: 13px;
+  text-align: center;
+  color: #765c50;
+  line-height: 1.5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">♡ Leebshaft</div>
+  <div class="yiddish" lang="yi" dir="rtl">ליבשאפט</div>
+  <div class="slogan">Love has no distance.</div>
+</header>
+
+<nav>
+  <a href="#gifts">Shop Gifts</a>
+  <a href="#order">Build Your Own</a>
+  <a href="#creative">Creative Studio</a>
+  <a href="#delivery">Delivery</a>
+  <a href="#about">About Us</a>
+</nav>
+
+<div class="hero">
+  <div class="heart">♡</div>
+  <h1>Send Love to<br>Eretz Yisroel</h1>
+  <p>
+    Gifts, surprises, letters, photos and
+    anything you can imagine.
+    Bringing a little feel of home
+    to someone you love.
+  </p>
+  <a class="btn" href="#order">Send a Surprise →</a>
+</div>
+
+<section id="gifts">
+  <h2>Every Occasion. Every Wish.</h2>
+  <div class="grid">
+
+    <div class="tile" onclick="choose('Shavuos')">
+      <span>🍰</span>
+      <h3>Shavuos</h3>
+      <p>Cheesecake and sweet surprises</p>
+    </div>
+
+    <div class="tile" onclick="choose('Chanukah')">
+      <span>🍩</span>
+      <h3>Chanukah</h3>
+      <p>Doughnuts, gelt and gifts</p>
+    </div>
+
+    <div class="tile" onclick="choose('Purim')">
+      <span>🎁</span>
+      <h3>Purim</h3>
+      <p>Personalized Mishloach Manos</p>
+    </div>
+
+    <div class="tile" onclick="choose('Birthday')">
+      <span>🎂</span>
+      <h3>Birthday</h3>
+      <p>Make their special day unforgettable</p>
+    </div>
+
+    <div class="tile" onclick="choose('Shabbos')">
+      <span>🕯️</span>
+      <h3>Shabbos</h3>
+      <p>A taste of home</p>
+    </div>
+
+    <div class="tile" onclick="choose('Just Because')">
+      <span>❤️</span>
+      <h3>Just Because</h3>
+      <p>No occasion needed</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="creative">
+  <h2>Make It Personal</h2>
+  <div class="grid">
+
+    <div class="tile" onclick="creative('Personal letter')">
+      <span>💌</span>
+      <h3>Letters</h3>
+      <p>Your words or written by us</p>
+    </div>
+
+    <div class="tile" onclick="creative('Custom poem')">
+      <span>✒️</span>
+      <h3>Poems</h3>
+      <p>English, Yiddish or Hebrew</p>
+    </div>
+
+    <div class="tile" onclick="creative('Printed photograph')">
+      <span>🖼️</span>
+      <h3>Photos</h3>
+      <p>Upload, print and frame</p>
+    </div>
+
+    <div class="tile" onclick="creative('Custom greeting card')">
+      <span>💝</span>
+      <h3>Cards</h3>
+      <p>Designed especially for them</p>
+    </div>
+
+    <div class="tile" onclick="creative('Poster or flyer')">
+      <span>🎨</span>
+      <h3>Flyers</h3>
+      <p>Posters, banners and designs</p>
+    </div>
+
+    <div class="tile" onclick="creative('Custom surprise')">
+      <span>✨</span>
+      <h3>Anything Else</h3>
+      <p>Tell us what you imagine</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="order">
+  <h2>Create Your Surprise</h2>
+
+  <p class="notice">
+    Prototype only. Please use fictional
+    information while testing.
+    No payment or real order will be submitted.
+  </p>
+
+  <form id="orderForm">
+
+    <label>Your name</label>
+    <input id="sender" required
+      placeholder="Sender's name">
+
+    <label>Your email</label>
+    <input id="email" type="email" required
+      placeholder="Email address">
+
+    <label>Occasion</label>
+    <select id="occasion">
+      <option>Just Because</option>
+      <option>Shavuos</option>
+      <option>Chanukah</option>
+      <option>Purim</option>
+      <option>Birthday</option>
+      <option>Shabbos</option>
+      <option>Mazel Tov</option>
+      <option>Other</option>
+    </select>
+
+    <label>What would you like to send?</label>
+    <textarea id="products" required
+      placeholder="Tell us exactly what you want, including specific products, stores, chocolates, doughnuts, flowers or anything else."></textarea>
+
+    <label>Preferred kosher certification</label>
+    <input id="kosher"
+      placeholder="Specific hechsher or requirements">
+
+    <label>Your budget in USD</label>
+    <input id="budget" type="number"
+      min="1" placeholder="Example: 100">
+
+    <label>Personalized additions</label>
+    <select id="addition">
+      <option>None</option>
+      <option>Personal letter</option>
+      <option>Custom poem</option>
+      <option>Printed photograph</option>
+      <option>Framed photograph</option>
+      <option>Custom greeting card</option>
+      <option>Poster or flyer</option>
+      <option>Custom surprise</option>
+      <option>Multiple additions</option>
+    </select>
+
+    <label>Personal message or creative instructions</label>
+    <textarea id="message"
+      placeholder="Write your message or tell us what you want us to create."></textarea>
+
+    <label>Preferred language</label>
+    <select id="language">
+      <option>English</option>
+      <option>Yiddish</option>
+      <option>Hebrew</option>
+    </select>
+
+    <label>Add photographs or documents</label>
+    <input id="photos" type="file"
+      accept="image/*,.pdf" multiple>
+
+    <div id="photoPreview"></div>
+
+    <p class="notice">
+      Files are previewed locally only.
+      They are not uploaded to a server.
+    </p>
+
+    <div id="delivery">
+
+      <h2>Delivery Details</h2>
+
+      <label>Recipient's full name</label>
+      <input id="recipient" required>
+
+      <label>Delivery location</label>
+      <select id="location">
+        <option>Dira / Apartment</option>
+        <option>Yeshiva</option>
+        <option>Seminary</option>
+        <option>Kollel</option>
+        <option>Workplace</option>
+        <option>Other</option>
+      </select>
+
+      <label>Institution or building name</label>
+      <input id="institution"
+        placeholder="If applicable">
+
+      <label>City</label>
+      <input id="city" required>
+
+      <label>Street and building number</label>
+      <input id="address" required>
+
+      <label>Floor, apartment or room</label>
+      <input id="room">
+
+      <label>Contact phone number</label>
+      <input id="phone" type="tel">
+
+      <label>Preferred delivery date</label>
+      <input id="date" type="date" required>
+
+      <label>Preferred delivery time (Israel time)</label>
+      <input id="time" type="time">
+
+      <label>Delivery instructions</label>
+      <textarea id="instructions"
+        placeholder="After night seder, contact a roommate, leave at reception, etc."></textarea>
+
+      <label class="check">
+        <input id="surprise" type="checkbox" checked>
+        Keep it a surprise!
+      </label>
+
+    </div>
+
+    <button type="submit">
+      Preview My Surprise ♡
+    </button>
+
+    <div id="summary" hidden></div>
+
+  </form>
+</section>
+
+<section id="about">
+  <h2>More Than a Gift</h2>
+  <p style="text-align:center;line-height:1.8">
+    Leebshaft was created to bring families
+    closer, no matter how many miles separate
+    them. From a simple chocolate bar to an
+    unforgettable birthday surprise, our goal
+    is to bring your love to their doorstep.
+  </p>
+</section>
+
+<footer>
+  <div style="font-size:32px">Leebshaft ♡</div>
+  <p>Love has no distance.</p>
+  <p>A feel of home.</p>
+  <small>Website prototype — not yet accepting orders.</small>
+</footer>
+
+<script>
+const el = id => document.getElementById(id);
+
+function choose(occasion) {
+  el("occasion").value = occasion;
+  el("order").scrollIntoView();
+}
+
+function creative(type) {
+  el("addition").value = type;
+  el("order").scrollIntoView();
+}
+
+let previewUrls = [];
+
+el("photos").addEventListener("change", function() {
+  previewUrls.forEach(url => URL.revokeObjectURL(url));
+  previewUrls = [];
+  el("photoPreview").replaceChildren();
+
+  for (const file of this.files) {
+    if (file.type.startsWith("image/")) {
+      const img = document.createElement("img");
+      const url = URL.createObjectURL(file);
+      previewUrls.push(url);
+      img.src = url;
+      img.alt = "Selected photo";
+      el("photoPreview").appendChild(img);
+    } else {
+      const name = document.createElement("p");
+      name.textContent = file.name;
+      el("photoPreview").appendChild(name);
+    }
+  }
+});
+
+el("orderForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const v = id => el(id).value || "Not specified";
+
+  const summary =
+    "LEEB SHAFT — YOUR SURPRISE\n\n" +
+    "From: " + v("sender") + "\n" +
+    "Email: " + v("email") + "\n" +
+    "To: " + v("recipient") + "\n" +
+    "Occasion: " + v("occasion") + "\n\n" +
+    "Gift request:\n" + v("products") + "\n\n" +
+    "Kosher requirements: " + v("kosher") + "\n" +
+    "Budget (USD): " + v("budget") + "\n" +
+    "Addition: " + v("addition") + "\n" +
+    "Language: " + v("language") + "\n" +
+    "Message: " + v("message") + "\n" +
+    "Selected files: " + el("photos").files.length + "\n\n" +
+    "DELIVERY\n" +
+    v("location") + "\n" +
+    v("institution") + "\n" +
+    v("city") + ", " + v("address") + "\n" +
+    "Room: " + v("room") + "\n" +
+    "Phone: " + v("phone") + "\n" +
+    "Date: " + v("date") + "\n" +
+    "Time (Israel): " + v("time") + "\n" +
+    "Instructions: " + v("instructions") + "\n" +
+    "Surprise: " +
+    (el("surprise").checked ? "Yes" : "No") +
+    "\n\nThis is a preview only. No order has been placed.";
+
+  el("summary").textContent = summary;
+  el("summary").hidden = false;
+  el("summary").scrollIntoView();
+});
+</script>
+
+</body>
+</html>
